@@ -1,6 +1,6 @@
-# Hi there!  I'm a BICT Undergraduate
+# Hi there!  I'm Niyafa 
 
- Undergraduate at **Rajarata University of Sri Lanka (RUSL)**, Faculty of Technology.
+BICT (Hons) Undergraduate at **Rajarata University of Sri Lanka (RUSL)**, Faculty of Technology.
 
 I'm passionate about technology, software quality, and building useful applications. I'm currently developing my skills in software testing and working towards becoming a **QA Automation Engineer**.
 
