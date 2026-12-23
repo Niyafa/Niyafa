@@ -50,7 +50,7 @@ I'm passionate about technology, software quality, and building useful applicati
 
 - **GitHub:** [@Niyafa](https://github.com/Niyafa)
 - **LinkedIn:** www.linkedin.com/in/fathima-niyafa-3305a236a
-- **Email:** fathimaniyafa7@gmail.com
+- **Email:** fniyafa524@gmail.com
 
 ###  Fun Fact
 
